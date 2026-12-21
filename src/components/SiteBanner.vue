@@ -24,7 +24,7 @@ function goLanguage(event: MouseEvent, slug: string): void {
 
 <template>
     <header class="shrink-0 bg-ink-900/90 backdrop-blur border-b border-line/5">
-        <div class="px-3 sm:px-5 py-2.5 flex items-center gap-3">
+        <div class="px-3 sm:px-5 py-2.5 flex flex-wrap items-center gap-3">
             <!-- The home mark on the left: the same house icon, pointed at the same
                  place, as the Turing Machines and Connect Four showcases carry, so
                  every pattygcoding.com project returns to the portfolio from the
@@ -43,10 +43,10 @@ function goLanguage(event: MouseEvent, slug: string): void {
                 <span class="text-sm font-semibold tracking-tight whitespace-nowrap">Scripting <span class="text-accent">Library</span></span>
             </a>
 
-            <!-- The language types.  One row that scrolls sideways on a phone rather
-                 than wrapping, so the banner stays one bar tall. -->
+            <!-- The language types.  On a phone the links take their own row under the
+                 brand rather than clipping behind the GitHub and theme buttons. -->
             <nav aria-label="Languages"
-                 class="flex items-center gap-1 min-w-0 overflow-x-auto menu-scroll">
+                 class="order-3 flex w-full md:order-none md:w-auto items-center gap-1 min-w-0 overflow-x-auto menu-scroll">
                 <a v-for="group in languageCards" :key="group.slug"
                    :href="languageUrl(group.slug)"
                    :aria-current="group.slug === state.languageSlug ? 'page' : undefined"

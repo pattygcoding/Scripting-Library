@@ -11,7 +11,6 @@ import ScriptCard from "./ScriptCard.vue";
 <template>
     <main class="flex-1 min-h-0 overflow-y-auto">
         <div class="mx-auto w-full max-w-6xl px-3 sm:px-6 py-8 sm:py-12">
-            <p class="micro text-fg-dim">Scripting Library</p>
             <h1 class="mt-2 text-3xl sm:text-4xl font-semibold tracking-tight text-fg-strong">
                 Scripts in Bash, Lua, PowerShell, Python, Ruby and VBA
             </h1>
