@@ -22,6 +22,6 @@ function onClick(event: MouseEvent): void {
         <!-- The first sentence of the script's own README, so a card says what the
              script does rather than only what it is called. -->
         <p v-if="item.summary" class="clamp-2 mt-2 text-xs leading-relaxed text-fg-muted">{{ item.summary }}</p>
-        <p class="mt-3 text-[11px] font-mono text-fg-dim truncate">{{ item.folder }}</p>
+        <p class="mt-3 text-[11px] text-fg-dim truncate">{{ item.folder }}</p>
     </a>
 </template>

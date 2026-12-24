@@ -88,9 +88,7 @@ html[data-theme="light"] .theme-icon-sun { display: none; }
 
 /* Small uppercase mono label, as on the portfolio ("PG / ENGINEERING & PRODUCT"). */
 .micro {
-    font-family: "Spline Sans Mono", ui-monospace, monospace;
-    text-transform: uppercase;
-    letter-spacing: 0.18em;
+    font-family: var(--font-sans);
     font-size: 10px;
     line-height: 1.4;
 }
@@ -109,10 +107,9 @@ pre code { white-space: pre; }
 /* A script's file-extension tag, e.g. ".sh" / ".ps1".  Declared outside .micro
    so it can opt out of the uppercase/wide tracking. */
 .lang-tag {
-    font-family: "Spline Sans Mono", ui-monospace, monospace;
+    font-family: var(--font-sans);
     font-size: 10px;
-    letter-spacing: 0.02em;
-    text-transform: none;
+    letter-spacing: 0.01em;
     padding: 1px 6px;
     border-radius: 6px;
     color: rgb(var(--fg-soft));
@@ -202,7 +199,7 @@ pre.cf-code code[class*="language-"] {
 .doc-markdown li > ol { margin: 0.3em 0; }
 
 .doc-markdown code {
-    font-family: "Spline Sans Mono", ui-monospace, monospace;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     font-size: 0.9em;
     padding: 0.1em 0.35em;
     border: 1px solid rgb(var(--line) / 0.08);
